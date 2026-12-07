@@ -2,7 +2,7 @@
 ** src/puzzles/aoc2020/day18.rs
 */
 
-use super::Solution;
+use crate::types::Solution;
 
 #[derive(Debug, Clone, Copy, PartialEq)]
 enum Token {

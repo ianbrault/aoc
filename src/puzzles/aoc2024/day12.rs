@@ -2,8 +2,7 @@
 ** src/puzzles/aoc2024/day12.rs
 */
 
-use super::Solution;
-use crate::types::{Direction, Grid, Point};
+use crate::types::{Direction, Grid, Point, Solution};
 
 use std::collections::{HashSet, VecDeque};
 

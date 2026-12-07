@@ -2,9 +2,8 @@
 ** src/puzzles/aoc2024/day21.rs
 */
 
-use super::Solution;
 use crate::hash_map;
-use crate::types::Point;
+use crate::types::{Point, Solution};
 
 use std::cmp;
 use std::collections::{HashMap, VecDeque};

@@ -2,7 +2,7 @@
 ** src/puzzles/aoc2024/day9.rs
 */
 
-use super::Solution;
+use crate::types::Solution;
 
 use std::collections::VecDeque;
 use std::iter;

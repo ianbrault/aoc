@@ -2,7 +2,7 @@
 ** src/puzzles/aoc2023/day6.rs
 */
 
-use super::Solution;
+use crate::types::Solution;
 use crate::utils;
 
 fn parse_records(input: &str) -> Vec<(u64, u64)> {

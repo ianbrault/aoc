@@ -2,7 +2,7 @@
 ** src/puzzles/aoc2020/day5.rs
 */
 
-use super::Solution;
+use crate::types::Solution;
 
 struct BoardingPass(u64);
 

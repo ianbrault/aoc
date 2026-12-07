@@ -2,7 +2,7 @@
 ** src/puzzles/aoc2020/day12.rs
 */
 
-use super::Solution;
+use crate::types::Solution;
 
 #[derive(Clone, Copy)]
 enum NavigationDirection {

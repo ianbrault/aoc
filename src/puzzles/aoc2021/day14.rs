@@ -2,8 +2,7 @@
 ** src/puzzles/aoc2021/day14.rs
 */
 
-use super::Solution;
-use crate::types::Counter;
+use crate::types::{Counter, Solution};
 use crate::utils;
 
 use std::collections::HashMap;

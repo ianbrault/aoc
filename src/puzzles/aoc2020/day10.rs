@@ -2,7 +2,7 @@
 ** src/puzzles/aoc2020/day10.rs
 */
 
-use super::Solution;
+use crate::types::Solution;
 
 fn adapter_arrangements(joltages: &[u8]) -> usize {
     // the sorted joltages as a DAG, where vertices are connected by an edge if their differences

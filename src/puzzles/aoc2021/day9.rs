@@ -2,8 +2,7 @@
 ** src/puzzles/aoc2021/day9.rs
 */
 
-use super::Solution;
-use crate::types::Grid;
+use crate::types::{Grid, Solution};
 
 use std::collections::{HashSet, VecDeque};
 

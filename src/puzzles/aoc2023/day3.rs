@@ -2,8 +2,7 @@
 ** src/puzzles/aoc2023/day3.rs
 */
 
-use super::Solution;
-use crate::types::Point;
+use crate::types::{Point, Solution};
 
 struct EngineNumber {
     id: u32,

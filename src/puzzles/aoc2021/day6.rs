@@ -2,7 +2,7 @@
 ** src/puzzles/aoc2021/day6.rs
 */
 
-use super::Solution;
+use crate::types::Solution;
 
 const LIFECYCLE: usize = 6;
 const INACTIVE_PERIOD: usize = 2;

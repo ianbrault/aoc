@@ -2,7 +2,7 @@
 ** src/puzzles/aoc2024/day23.rs
 */
 
-use super::Solution;
+use crate::types::Solution;
 
 use std::collections::{BTreeSet, HashMap, HashSet};
 

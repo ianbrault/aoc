@@ -2,7 +2,7 @@
 ** src/puzzles/aoc2020/day15.rs
 */
 
-use super::Solution;
+use crate::types::Solution;
 
 fn run_game(input: &[usize], turns: usize) -> usize {
     let mut previous;

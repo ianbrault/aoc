@@ -2,8 +2,8 @@
 ** src/driver.rs
 */
 
-use crate::itertools::*;
-use crate::puzzles::{Answer, Puzzle, PuzzleIterator, PuzzleModules};
+use crate::router;
+use crate::types::{Answer, Puzzle};
 use crate::utils;
 
 use log::{debug, info};
@@ -13,14 +13,12 @@ use std::env;
 use std::path::Path;
 use std::time::Instant;
 
-const PROJECT_DIR: &str = env!("CARGO_MANIFEST_DIR");
-
 fn load_input(puzzle: Puzzle, sample: bool) -> String {
     let prefix = if sample { "sample" } else { "full" };
     let local_path = Path::new("input")
         .join(puzzle.year.to_string())
-        .join(format!("{}/{}.txt", prefix, puzzle.day + 1));
-    let full_path = Path::new(PROJECT_DIR).join(&local_path);
+        .join(format!("{}/{}.txt", prefix, puzzle.day));
+    let full_path = Path::new(env!("CARGO_MANIFEST_DIR")).join(&local_path);
     debug!(
         "Loading {} input from: {}",
         puzzle,
@@ -42,10 +40,10 @@ fn answer_to_string(answer: Option<Answer>) -> String {
 }
 
 pub fn run_puzzles(year: Option<usize>, day: Option<usize>, sample: bool) {
-    for puzzle in PuzzleIterator::new(year, day) {
+    for puzzle in router::iter_puzzles(year, day) {
         info!("{}", puzzle);
         let input = load_input(puzzle, sample);
-        let solver = PuzzleModules::dispatch(puzzle.year, puzzle.day);
+        let solver = router::get_solver(puzzle);
 
         // Solve the puzzle and benchmark
         let t = Instant::now();
@@ -63,9 +61,9 @@ pub fn run_benchmark(iterations: usize) {
     // Run puzzle benchmarks
     let mut benchmark = HashMap::new();
     for _ in 0..iterations {
-        for puzzle in PuzzleIterator::all() {
+        for puzzle in router::iter_all_puzzles() {
             let input = load_input(puzzle, false);
-            let solver = PuzzleModules::dispatch(puzzle.year, puzzle.day);
+            let solver = router::get_solver(puzzle);
 
             let t = Instant::now();
             (solver)(input);
@@ -82,7 +80,7 @@ pub fn run_benchmark(iterations: usize) {
         "Results are benchmarked with {} executions through each solution.\n",
         iterations
     );
-    for year in PuzzleIterator::all().map(|puzzle| puzzle.year).dedup() {
+    for year in router::iter_puzzle_years() {
         if incomplete.contains(&year) {
             println!("### {} (incomplete)\n", year);
         } else {
@@ -90,12 +88,9 @@ pub fn run_benchmark(iterations: usize) {
         }
         println!("| Puzzle | Time (ms) |");
         println!("|:---|---:|");
-        for puzzle in PuzzleIterator::all() {
-            if puzzle.year != year {
-                continue;
-            }
+        for puzzle in router::iter_puzzles(Some(year), None) {
             let t = benchmark[&puzzle].iter().sum::<f64>() / benchmark[&puzzle].len() as f64;
-            println!("| {} | {:.3} |", puzzle.day + 1, t);
+            println!("| {} | {:.3} |", puzzle.day, t);
         }
         println!();
     }

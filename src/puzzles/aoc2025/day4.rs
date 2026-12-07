@@ -2,8 +2,7 @@
 ** src/puzzles/aoc2025/day4.rs
 */
 
-use super::Solution;
-use crate::types::Grid;
+use crate::types::{Grid, Solution};
 
 #[derive(Clone, PartialEq)]
 enum State {

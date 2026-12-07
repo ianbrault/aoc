@@ -2,7 +2,7 @@
 ** src/puzzles/aoc2020/day16.rs
 */
 
-use super::Solution;
+use crate::types::Solution;
 use crate::utils;
 
 use std::collections::HashMap;

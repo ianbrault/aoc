@@ -2,8 +2,7 @@
 ** src/puzzles/aoc2021/day11.rs
 */
 
-use super::Solution;
-use crate::types::Grid;
+use crate::types::{Grid, Solution};
 
 fn run_step(cells: &mut Grid<u32>) -> u64 {
     let mut flashes = 0;

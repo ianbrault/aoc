@@ -2,8 +2,7 @@
 ** src/puzzles/aoc2023/day7.rs
 */
 
-use super::Solution;
-use crate::types::Counter;
+use crate::types::{Counter, Solution};
 use crate::utils;
 
 use log::debug;

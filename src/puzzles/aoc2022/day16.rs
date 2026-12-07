@@ -2,8 +2,8 @@
 ** src/puzzles/aoc2022/day16.rs
 */
 
-use super::Solution;
 use crate::itertools::*;
+use crate::types::Solution;
 
 use log::debug;
 

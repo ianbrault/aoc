@@ -2,7 +2,7 @@
 ** src/puzzles/aoc2022/day11.rs
 */
 
-use super::Solution;
+use crate::types::Solution;
 
 const LINES_PER_MONKEY: usize = 6;
 

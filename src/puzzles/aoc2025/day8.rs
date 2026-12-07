@@ -2,8 +2,7 @@
 ** src/puzzles/aoc2025/day8.rs
 */
 
-use super::Solution;
-use crate::types::Point3D;
+use crate::types::{Point3D, Solution};
 
 use std::cmp;
 use std::collections::HashSet;

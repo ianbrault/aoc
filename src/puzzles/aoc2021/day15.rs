@@ -2,8 +2,7 @@
 ** src/puzzles/aoc2021/day15.rs
 */
 
-use super::Solution;
-use crate::types::Grid;
+use crate::types::{Grid, Solution};
 
 use std::cmp::Ordering;
 use std::collections::BinaryHeap;

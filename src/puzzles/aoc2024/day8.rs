@@ -2,8 +2,7 @@
 ** src/puzzles/aoc2024/day8.rs
 */
 
-use super::Solution;
-use crate::types::{Grid, Point};
+use crate::types::{Grid, Point, Solution};
 use crate::utils;
 
 use log::debug;

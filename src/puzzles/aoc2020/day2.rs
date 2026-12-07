@@ -2,8 +2,7 @@
 ** src/puzzles/aoc2020/day2.rs
 */
 
-use super::Solution;
-use crate::types::Counter;
+use crate::types::{Counter, Solution};
 use crate::utils;
 
 // there are 2 ways to interpret the x and y numbers in the password policy

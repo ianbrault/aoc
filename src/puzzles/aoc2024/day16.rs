@@ -2,8 +2,7 @@
 ** src/puzzles/aoc2024/day16.rs
 */
 
-use super::Solution;
-use crate::types::{Direction, Grid};
+use crate::types::{Direction, Grid, Solution};
 
 use std::cmp::Ordering;
 use std::collections::{BinaryHeap, HashMap, HashSet};

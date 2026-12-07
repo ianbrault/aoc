@@ -2,7 +2,7 @@
 ** src/puzzles/aoc2025/day12.rs
 */
 
-use super::Solution;
+use crate::types::Solution;
 use crate::utils;
 
 use nalgebra::Matrix3;

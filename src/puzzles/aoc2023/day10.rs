@@ -2,8 +2,7 @@
 ** src/puzzles/aoc2023/day10.rs
 */
 
-use super::Solution;
-use crate::types::Grid;
+use crate::types::{Grid, Solution};
 
 use log::debug;
 

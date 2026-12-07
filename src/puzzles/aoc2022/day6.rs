@@ -2,7 +2,7 @@
 ** src/puzzles/aoc2022/day6.rs
 */
 
-use super::Solution;
+use crate::types::Solution;
 
 const N_CHARS: usize = 26;
 const CHAR_BASE: u32 = 'a' as u32;

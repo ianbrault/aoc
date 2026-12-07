@@ -2,7 +2,7 @@
 ** src/puzzles/aoc2021/day16.rs
 */
 
-use super::Solution;
+use crate::types::Solution;
 
 #[derive(Debug, PartialEq)]
 enum PacketType {

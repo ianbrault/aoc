@@ -2,7 +2,7 @@
 ** src/puzzles/aoc2021/day4.rs
 */
 
-use super::Solution;
+use crate::types::Solution;
 
 use std::collections::{HashMap, HashSet};
 

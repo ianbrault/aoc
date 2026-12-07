@@ -2,8 +2,7 @@
 ** src/puzzles/aoc2020/day6.rs
 */
 
-use super::Solution;
-use crate::types::Counter;
+use crate::types::{Counter, Solution};
 
 use std::collections::BTreeSet;
 

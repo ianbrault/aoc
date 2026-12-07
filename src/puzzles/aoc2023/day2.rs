@@ -2,7 +2,7 @@
 ** src/puzzles/aoc2023/day2.rs
 */
 
-use super::Solution;
+use crate::types::Solution;
 use crate::utils;
 
 use log::debug;

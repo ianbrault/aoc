@@ -2,7 +2,7 @@
 ** src/puzzles/aoc2021/day1.rs
 */
 
-use super::Solution;
+use crate::types::Solution;
 
 pub fn solve(input: String) -> Solution {
     let mut solution = Solution::new();

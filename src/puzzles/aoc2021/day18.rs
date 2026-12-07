@@ -2,7 +2,7 @@
 ** src/puzzles/aoc2021/day18.rs
 */
 
-use super::Solution;
+use crate::types::Solution;
 
 use std::cmp;
 use std::collections::HashMap;

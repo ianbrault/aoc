@@ -2,8 +2,7 @@
 ** src/puzzles/aoc2024/day20.rs
 */
 
-use super::Solution;
-use crate::types::{Direction, Maze};
+use crate::types::{Direction, Maze, Solution};
 
 use std::cmp;
 use std::collections::HashMap;

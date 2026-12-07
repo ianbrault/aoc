@@ -2,8 +2,7 @@
 ** src/puzzles/aoc2024/day11.rs
 */
 
-use super::Solution;
-use crate::types::Counter;
+use crate::types::{Counter, Solution};
 use crate::utils;
 
 fn blink(stones: &[u64], count: usize) -> usize {

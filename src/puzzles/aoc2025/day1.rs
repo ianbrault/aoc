@@ -2,7 +2,7 @@
 ** src/puzzles/aoc2025/day1.rs
 */
 
-use super::Solution;
+use crate::types::Solution;
 
 fn parse_rotation(value: &str) -> i64 {
     let multiplier = match value.chars().next().unwrap() {

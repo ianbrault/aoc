@@ -2,7 +2,7 @@
 ** src/puzzles/aoc2021/day10.rs
 */
 
-use super::Solution;
+use crate::types::Solution;
 
 fn is_opener(c: char) -> bool {
     matches!(c, '(' | '[' | '{' | '<')

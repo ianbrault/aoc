@@ -2,8 +2,7 @@
 ** src/puzzles/aoc2020/day11.rs
 */
 
-use super::Solution;
-use crate::types::{Direction, Grid};
+use crate::types::{Direction, Grid, Solution};
 
 #[derive(Clone, Copy, Default)]
 enum State {

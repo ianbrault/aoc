@@ -2,7 +2,7 @@
 ** src/puzzles/aoc2021/day2.rs
 */
 
-use super::Solution;
+use crate::types::Solution;
 use crate::utils;
 
 enum Direction {

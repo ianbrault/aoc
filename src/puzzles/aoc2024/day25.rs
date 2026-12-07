@@ -2,7 +2,7 @@
 ** src/puzzles/aoc2024/day25.rs
 */
 
-use super::Solution;
+use crate::types::Solution;
 
 enum SchematicType {
     Lock,

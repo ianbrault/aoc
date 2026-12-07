@@ -2,8 +2,7 @@
 ** src/puzzles/aoc2022/day15.rs
 */
 
-use super::Solution;
-use crate::types::{Point, RangeInclusive};
+use crate::types::{Point, RangeInclusive, Solution};
 use crate::utils;
 
 use std::cmp;

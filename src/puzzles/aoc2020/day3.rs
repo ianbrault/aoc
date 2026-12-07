@@ -2,8 +2,7 @@
 ** src/puzzles/aoc2020/day3.rs
 */
 
-use super::Solution;
-use crate::types::Maze;
+use crate::types::{Maze, Solution};
 
 fn traverse(map: &Maze, dx: usize, dy: usize) -> usize {
     let mut trees = 0;

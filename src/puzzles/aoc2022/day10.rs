@@ -2,7 +2,7 @@
 ** src/puzzles/aoc2022/day10.rs
 */
 
-use super::Solution;
+use crate::types::Solution;
 
 #[derive(Debug)]
 enum Instruction {

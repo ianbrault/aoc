@@ -2,8 +2,8 @@
 ** src/puzzles/aoc2023/day5.rs
 */
 
-use super::Solution;
 use crate::itertools::*;
+use crate::types::Solution;
 use crate::utils;
 
 use case_iterable::CaseIterable;

@@ -2,7 +2,7 @@
 ** src/puzzles/aoc2025/day6.rs
 */
 
-use super::Solution;
+use crate::types::Solution;
 
 #[derive(Clone, Copy)]
 enum Operation {

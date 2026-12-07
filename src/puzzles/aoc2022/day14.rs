@@ -2,8 +2,7 @@
 ** src/puzzles/aoc2022/day14.rs
 */
 
-use super::Solution;
-use crate::types::Point;
+use crate::types::{Point, Solution};
 
 use log::debug;
 

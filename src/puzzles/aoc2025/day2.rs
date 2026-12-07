@@ -2,9 +2,8 @@
 ** src/puzzles/aoc2025/day2.rs
 */
 
-use super::Solution;
 use crate::itertools::*;
-use crate::types::RangeInclusive;
+use crate::types::{RangeInclusive, Solution};
 use crate::utils;
 
 fn parse_range(value: &str) -> RangeInclusive<u64> {

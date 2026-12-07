@@ -2,8 +2,7 @@
 ** src/puzzles/aoc2025/day5.rs
 */
 
-use super::Solution;
-use crate::types::RangeInclusive;
+use crate::types::{RangeInclusive, Solution};
 use crate::utils;
 
 struct Database {

@@ -6,6 +6,7 @@ mod driver;
 mod itertools;
 mod macros;
 mod puzzles;
+mod router;
 mod types;
 mod utils;
 

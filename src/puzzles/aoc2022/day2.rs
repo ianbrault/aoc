@@ -2,7 +2,7 @@
 ** src/puzzles/aoc2022/day2.rs
 */
 
-use super::Solution;
+use crate::types::Solution;
 
 #[derive(Clone)]
 enum Move {

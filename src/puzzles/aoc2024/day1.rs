@@ -2,8 +2,7 @@
 ** src/puzzles/aoc2024/day1.rs
 */
 
-use super::Solution;
-use crate::types::Counter;
+use crate::types::{Counter, Solution};
 use crate::utils;
 
 fn parse_lists(input: String) -> (Vec<i64>, Vec<i64>) {

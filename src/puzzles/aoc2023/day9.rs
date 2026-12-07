@@ -2,7 +2,7 @@
 ** src/puzzles/aoc2023/day9.rs
 */
 
-use super::Solution;
+use crate::types::Solution;
 use crate::utils;
 
 fn all_zeros(sequence: &[i64]) -> bool {

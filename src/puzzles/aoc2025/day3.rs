@@ -2,7 +2,7 @@
 ** src/puzzles/aoc2025/day3.rs
 */
 
-use super::Solution;
+use crate::types::Solution;
 
 fn find_digit(bank: &[u64], digits: usize, index: usize, start: usize) -> (u64, usize) {
     // Reserve digits at the end so enough remain for the rest of the joltage

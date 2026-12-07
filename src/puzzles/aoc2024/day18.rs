@@ -2,8 +2,7 @@
 ** src/puzzles/aoc2024/day18.rs
 */
 
-use super::Solution;
-use crate::types::{Maze, Point};
+use crate::types::{Maze, Point, Solution};
 
 fn drop_bytes(space: &mut Maze, bytes: &[Point]) {
     for point in bytes {

@@ -2,8 +2,7 @@
 ** src/puzzles/aoc2024/day13.rs
 */
 
-use super::Solution;
-use crate::types::Point;
+use crate::types::{Point, Solution};
 use crate::utils;
 
 use nalgebra::{Matrix2, Vector2};

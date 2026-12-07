@@ -1,3 +1,9 @@
+# Advent of Code
+
+## TODO
+
+- Try out more `const fn`
+
 ## Results
 
 Results are benchmarked with 10 executions through each solution.

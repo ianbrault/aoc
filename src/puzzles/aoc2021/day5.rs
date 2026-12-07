@@ -2,8 +2,7 @@
 ** src/puzzles/aoc2021/day5.rs
 */
 
-use super::Solution;
-use crate::types::{Line, Point};
+use crate::types::{Line, Point, Solution};
 
 use std::cmp;
 use std::collections::HashSet;

@@ -2,7 +2,7 @@
 ** src/puzzles/aoc2021/day3.rs
 */
 
-use super::Solution;
+use crate::types::Solution;
 
 const N_BITS: usize = 12;
 

@@ -2,7 +2,7 @@
 ** src/puzzles/aoc2020/day13.rs
 */
 
-use super::Solution;
+use crate::types::Solution;
 use crate::utils;
 
 // an adaptation of Bézout's identity (using the extended Euclidean algorithm) for modular integers

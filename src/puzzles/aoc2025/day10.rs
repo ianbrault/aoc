@@ -2,8 +2,8 @@
 ** src/puzzles/aoc2025/day10.rs
 */
 
-use super::Solution;
 use crate::itertools::*;
+use crate::types::Solution;
 
 use std::cmp;
 use std::collections::HashMap;

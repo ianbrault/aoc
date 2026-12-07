@@ -2,7 +2,7 @@
 ** src/puzzles/aoc2022/day4.rs
 */
 
-use super::Solution;
+use crate::types::Solution;
 use crate::utils;
 
 struct Pair(u8, u8);
