@@ -124,9 +124,30 @@ impl SevenSegment {
                 }
             },
             6 => match self.segments_solved::<6>(solution) {
-                [Segment::A, Segment::B, Segment::C, Segment::E, Segment::F, Segment::G] => 0,
-                [Segment::A, Segment::B, Segment::D, Segment::E, Segment::F, Segment::G] => 6,
-                [Segment::A, Segment::B, Segment::C, Segment::D, Segment::F, Segment::G] => 9,
+                [
+                    Segment::A,
+                    Segment::B,
+                    Segment::C,
+                    Segment::E,
+                    Segment::F,
+                    Segment::G,
+                ] => 0,
+                [
+                    Segment::A,
+                    Segment::B,
+                    Segment::D,
+                    Segment::E,
+                    Segment::F,
+                    Segment::G,
+                ] => 6,
+                [
+                    Segment::A,
+                    Segment::B,
+                    Segment::C,
+                    Segment::D,
+                    Segment::F,
+                    Segment::G,
+                ] => 9,
                 _ => {
                     unreachable!();
                 }
@@ -154,11 +175,7 @@ struct Entry {
 
 impl Entry {
     fn other(array: [Segment; 2], val: Segment) -> Segment {
-        if array[0] == val {
-            array[1]
-        } else {
-            array[0]
-        }
+        if array[0] == val { array[1] } else { array[0] }
     }
 
     fn new(signals: [SevenSegment; 10], output: [SevenSegment; 4]) -> Self {

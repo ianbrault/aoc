@@ -118,9 +118,7 @@ impl TryFrom<&str> for Point3D {
                 let z = z_str.parse::<i64>()?;
                 Result::Ok(Self::new(x, y, z))
             }
-            _ => {
-                Result::Err(Error::msg("invalid format"))
-            }
+            _ => Result::Err(Error::msg("invalid format")),
         }
     }
 }

@@ -44,11 +44,16 @@ struct DistanceMatrix(HashMap<((usize, usize), Direction), usize>);
 
 impl DistanceMatrix {
     fn get(&self, point: (usize, usize)) -> Option<usize> {
-        Direction::cardinal().filter_map(|direction| self.0.get(&(point, direction)).copied()).min()
+        Direction::cardinal()
+            .filter_map(|direction| self.0.get(&(point, direction)).copied())
+            .min()
     }
 }
 
-fn maze_distance_matrix(grid: &Grid<char>, initial: Vec<((usize, usize), Direction)>) -> DistanceMatrix {
+fn maze_distance_matrix(
+    grid: &Grid<char>,
+    initial: Vec<((usize, usize), Direction)>,
+) -> DistanceMatrix {
     let mut distances = HashMap::new();
     let mut heap = BinaryHeap::new();
 
@@ -70,7 +75,9 @@ fn maze_distance_matrix(grid: &Grid<char>, initial: Vec<((usize, usize), Directi
             if next_direction == direction {
                 continue;
             }
-            let next_distance = distances.entry((position, next_direction)).or_insert(usize::MAX);
+            let next_distance = distances
+                .entry((position, next_direction))
+                .or_insert(usize::MAX);
             if *next_distance > cost + 1000 {
                 *next_distance = cost + 1000;
                 heap.push(SearchState::new(position, next_direction, cost + 1000));
@@ -91,7 +98,9 @@ fn maze_best_paths(grid: &Grid<char>, distances_from_start: DistanceMatrix) -> O
     let end = grid.find(&'E')?;
     let distance_to_end = distances_from_start.get(end)?;
 
-    let initial = Direction::cardinal().map(|direction| (end, direction)).collect::<Vec<_>>();
+    let initial = Direction::cardinal()
+        .map(|direction| (end, direction))
+        .collect::<Vec<_>>();
     let distances_from_end = maze_distance_matrix(grid, initial);
 
     let mut points = HashSet::new();
@@ -99,9 +108,20 @@ fn maze_best_paths(grid: &Grid<char>, distances_from_start: DistanceMatrix) -> O
         let point = (i, j);
         for direction in Direction::cardinal() {
             let flip_direction = direction.turn_90_clockwise().turn_90_clockwise();
-            let distance_from_start = distances_from_start.0.get(&(point, direction)).cloned().unwrap_or(usize::MAX);
-            let distance_from_end = distances_from_end.0.get(&(point, flip_direction)).cloned().unwrap_or(usize::MAX);
-            if distance_from_start < usize::MAX && distance_from_end < usize::MAX && distance_from_start + distance_from_end == distance_to_end {
+            let distance_from_start = distances_from_start
+                .0
+                .get(&(point, direction))
+                .cloned()
+                .unwrap_or(usize::MAX);
+            let distance_from_end = distances_from_end
+                .0
+                .get(&(point, flip_direction))
+                .cloned()
+                .unwrap_or(usize::MAX);
+            if distance_from_start < usize::MAX
+                && distance_from_end < usize::MAX
+                && distance_from_start + distance_from_end == distance_to_end
+            {
                 points.insert(point);
             }
         }

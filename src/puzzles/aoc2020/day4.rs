@@ -100,19 +100,11 @@ impl Passport {
             return None;
         }
         let non_hex_digits = s[1..].chars().filter(|c| !c.is_ascii_hexdigit()).count();
-        if non_hex_digits == 0 {
-            Some(s)
-        } else {
-            None
-        }
+        if non_hex_digits == 0 { Some(s) } else { None }
     }
 
     fn parse_pid(s: &str) -> Option<u32> {
-        if s.len() != 9 {
-            None
-        } else {
-            s.parse().ok()
-        }
+        if s.len() != 9 { None } else { s.parse().ok() }
     }
 
     fn parse(batch: &str) -> Option<Self> {
