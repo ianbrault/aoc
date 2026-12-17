@@ -49,20 +49,28 @@ where
         self.counts.remove(&element)
     }
 
-    pub fn sorted(&self) -> impl Iterator<Item = (&T, usize)> {
+    pub fn sorted_increasing(&self) -> impl Iterator<Item = (&T, usize)> {
+        let mut paired_list = self.counts.iter().map(|(k, &v)| (k, v)).collect::<Vec<_>>();
+        paired_list.sort_by_key(|&(_, v)| v);
+        paired_list.into_iter()
+    }
+
+    pub fn sorted_decreasing(&self) -> impl Iterator<Item = (&T, usize)> {
         let mut paired_list = self.counts.iter().map(|(k, &v)| (k, v)).collect::<Vec<_>>();
         paired_list.sort_by_key(|&(_, v)| v);
         paired_list.into_iter().rev()
     }
 
     pub fn min(&self) -> usize {
-        let sorted = self.sorted().collect::<Vec<_>>();
-        sorted.last().map_or(0, |&(_, count)| count)
+        self.sorted_increasing()
+            .nth(0)
+            .map_or(0, |(_, count)| count)
     }
 
     pub fn max(&self) -> usize {
-        let sorted = self.sorted().collect::<Vec<_>>();
-        sorted.first().map_or(0, |&(_, count)| count)
+        self.sorted_decreasing()
+            .nth(0)
+            .map_or(0, |(_, count)| count)
     }
 
     pub fn iter(&self) -> impl Iterator<Item = (&T, &usize)> {

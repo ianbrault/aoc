@@ -88,7 +88,7 @@ enum HandType {
 
 impl HandType {
     fn from_card_counts(counter: Counter<&Card>) -> Self {
-        let sorted = counter.sorted().collect::<Vec<_>>();
+        let sorted = counter.sorted_decreasing().collect::<Vec<_>>();
         let (_, top_count) = sorted[0];
         let &(_, next_count) = sorted.get(1).unwrap_or(&(&&Card::Joker, 0));
         match top_count {
@@ -197,7 +197,7 @@ impl JokerHand {
         // check what the best card is
         let top_count = counter.max();
         let mut card_types = counter
-            .sorted()
+            .sorted_decreasing()
             .filter(|&(_, count)| count == top_count)
             .map(|(&card_type, _)| card_type.clone())
             .collect::<Vec<_>>();
